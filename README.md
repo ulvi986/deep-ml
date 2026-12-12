@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 2 problems · 0 labs · 0 math · 0 intuition
+**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-12 | [solution](problems/1103-filter-rows-with-where) |
+| [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-12 | [solution](problems/0001-matrix-vector-dot-product) |
 | [The Memorised Fraction: Nearest Over Second-Nearest Training Distance](https://www.deep-ml.com/problems/2781) | easy | 2026-12-12 | [solution](problems/2781-the-memorised-fraction-nearest-over-second-nearest-training-distance) |
 
 ---
