@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:07:04.192Z",
+  "generated_at": "2026-12-12T20:21:00.472Z",
   "items": {
     "problem:1103": {
       "kind": "problem",
@@ -23,9 +23,9 @@
       "url": "https://www.deep-ml.com/problems/2781",
       "path": "problems/2781-the-memorised-fraction-nearest-over-second-nearest-training-distance",
       "first_solved_at": "2026-12-12T20:07:03.398Z",
-      "last_pushed_at": "2026-12-12T20:07:03.398Z",
+      "last_pushed_at": "2026-12-12T20:20:59.691Z",
       "language": "python",
-      "lines": 44
+      "lines": 49
     }
   }
 }

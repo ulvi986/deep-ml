@@ -20,7 +20,6 @@ def memorised_fraction(samples, train, k=1/3):
     if len(samples) == 0:
         return (0.0, [], [])
 
-    goturulmus_samplelerin_sayi = 0
     list2 = []
     list3 = []
 
@@ -28,17 +27,23 @@ def memorised_fraction(samples, train, k=1/3):
         list1 = []
 
         for i in range(len(train)):
-            list1.append((np.linalg.norm(samples[j] - train[i]), i))
+            distance = np.sqrt(np.sum(abs(samples[j] - train[i]) ** 2))
+            list1.append((distance, i))
 
         list1 = sorted(list1)
         list1 = list1[:2]
 
         list3.append(list1[0][1])
 
-        if list1[0][0] < k * list1[1][0]:
+        if list1[1][0] != 0 and list1[0][0] / list1[1][0] < k:
             list2.append(True)
-            goturulmus_samplelerin_sayi += 1
         else:
             list2.append(False)
 
-    return (goturulmus_samplelerin_sayi / len(samples), list2, list3)
+    duzgun = 0
+
+    for i in list2:
+        if i == True:
+            duzgun += 1
+
+    return (duzgun / len(list2), list2, list3)
