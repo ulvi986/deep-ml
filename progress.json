@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:34:53.261Z",
+  "generated_at": "2026-12-13T09:43:20.959Z",
   "items": {
     "problem:1103": {
       "kind": "problem",
@@ -37,6 +37,19 @@
       "path": "problems/0001-matrix-vector-dot-product",
       "first_solved_at": "2026-12-12T20:34:52.432Z",
       "last_pushed_at": "2026-12-12T20:34:52.432Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-12-13T09:43:18.917Z",
+      "last_pushed_at": "2026-12-13T09:43:18.917Z",
       "language": "python",
       "lines": 18
     }
