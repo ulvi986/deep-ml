@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
+**7** solved · 7 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-12 | [solution](problems/1103-filter-rows-with-where) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-12 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-13 | [solution](problems/0003-reshape-matrix) |
+| [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-16 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [The Memorised Fraction: Nearest Over Second-Nearest Training Distance](https://www.deep-ml.com/problems/2781) | easy | 2026-12-12 | [solution](problems/2781-the-memorised-fraction-nearest-over-second-nearest-training-distance) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-13 | [solution](problems/0002-transpose-of-a-matrix) |
 
